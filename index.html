@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pawprint Fresh – fresh dog meals, portioned for your dog (fictional demo)</title>
+<meta name="description" content="Portfolio demo: landing page for a fictional fresh dog food subscription brand with a portion calculator, plan builder, A/B/C hero test and GA4-style events. Not a real business.">
+<meta property="og:title" content="Pawprint Fresh – portioned for your dog"><meta property="og:description" content="Fictional DTC brand demo by Yash Sarkar."><meta property="og:type" content="website">
+<style>
+:root{--g:#1f6f50;--o:#f08a24;--bg:#fbf8f2;--ink:#1d2a24}*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+header,section,footer{padding:48px max(20px,calc(50% - 480px))}header{background:var(--g);color:#fff}nav{display:flex;justify-content:space-between;font-weight:700}
+h1{font-size:2.3rem;line-height:1.15;margin:28px 0 12px}h2{margin-top:0}.btn{background:var(--o);color:#1d1d1d;border:0;padding:12px 20px;border-radius:8px;font-weight:700;cursor:pointer;font-size:1rem}
+.card{background:#fff;border-radius:12px;padding:20px;box-shadow:0 1px 6px #0002}.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+label{display:block;font-weight:600;margin:10px 0 4px}input,select{width:100%;padding:10px;border:1px solid #bbb;border-radius:8px;font-size:1rem}
+.err{color:#b00020}.big{font-size:1.8rem;font-weight:800;color:var(--g)}.note{font-size:.85rem;color:#555}#dbg{display:none;background:#111;color:#8f8;padding:12px;font:12px monospace;white-space:pre-wrap}
+.seg{display:flex;gap:8px;flex-wrap:wrap}.seg label{display:inline-flex;gap:6px;align-items:center;font-weight:500;margin:0}.seg input{width:auto}
+</style></head><body>
+<header><nav><span>🐾 Pawprint Fresh</span><span>Fictional brand · portfolio demo</span></nav>
+<h1 id="hl">Fresh meals, portioned for your dog.</h1><p id="sub">Tell us their weight and life stage. We work out a daily portion and a box that fits.</p>
+<button class="btn" id="cta">Build my dog's plan</button></header>
+<section><h2>Portion &amp; plan builder</h2><div class="grid"><div class="card"><form id="f" novalidate>
+<label for="w">Dog's weight (kg)</label><input id="w" type="number" step="0.1" value="12">
+<label for="st">Life stage</label><select id="st"><option value="puppy">Puppy (under 1 year)</option><option value="adult_neutered" selected>Adult, neutered</option><option value="adult_active">Adult, intact / very active</option><option value="senior">Senior</option><option value="weight_loss">Needs weight loss</option></select>
+<label for="ac">Activity</label><select id="ac"><option value="low">Low</option><option value="normal" selected>Normal</option><option value="high">High</option></select>
+<label for="cur">Currency</label><select id="cur"><option value="INR">INR (₹)</option><option value="AUD">AUD (A$)</option></select>
+<label>Delivery</label><div class="seg" id="plans"></div><p class="err" id="e" role="alert"></p></form></div>
+<div class="card" id="out" aria-live="polite"></div></div>
+<p class="note">Illustrative maths only (RER = 70 × kg^0.75 × a life-stage factor). It is not veterinary advice; check feeding with your vet. All prices, the recipe and the brand are fictional.</p></section>
+<section><h2>Why it works (demo claims kept honest)</h2><div class="grid"><div class="card"><b>Portioned, not guessed</b><p>Grams per day from a transparent formula, shown on screen.</p></div><div class="card"><b>Flexible boxes</b><p>Weekly, fortnightly or 4-weekly. Pause any time (demo copy).</p></div><div class="card"><b>Margin-guarded offers</b><p>Subscribe discounts never push gross margin below 40% in this model.</p></div></div></section>
+<section><h2>Get early access</h2><form id="lead" class="card" novalidate><label for="em">Email</label><input id="em" type="email" placeholder="you@example.com">
+<label class="seg"><input type="checkbox" id="co"> I agree to be contacted (demo only, nothing is sent or stored)</label><p class="err" id="le"></p><button class="btn" type="submit">Join the waitlist</button><p id="lr"></p></form>
+<pre id="dbg"></pre></section>
+<footer class="note">Fictional brand built by Yash Sarkar as a portfolio piece. MIT licensed. No real data, no real product. <a href="brief.html">Positioning &amp; launch brief</a></footer>
+<script src="lib.js"></script><script src="app.js"></script></body></html>
